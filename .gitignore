@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.swiftpm/
+.tmp-home/
+.superpowers/
+Codex Quota Bar.app/
+*.xcuserdata/
+DerivedData/
